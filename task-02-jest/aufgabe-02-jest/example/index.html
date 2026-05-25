@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+  <h1>Discount Calculator</h1>
+  <p id="result"></p>
+
+  <script type="module">
+    import { calculateDiscount } from "./myFunction.js";
+
+    const result = calculateDiscount(100, 20);
+    document.getElementById("result").textContent = "Price after discount: " + result;
+  </script>
+</body>
+</html>
